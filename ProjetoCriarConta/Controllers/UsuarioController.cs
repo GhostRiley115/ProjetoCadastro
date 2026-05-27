@@ -3,15 +3,15 @@ using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Mvc;
 using ProjetoCriarConta.Models;
 using System.Security.Claims;
-using static ProjetoCriarConta.Interface.IUsuarioRepository;
+using ProjetoCriarConta.Interface;
 
 namespace ProjetoCriarConta.Controllers
 {
     public class UsuarioController : Controller
     {
-        private readonly IUsuarioRepositorio _usuarioRepositorio;
+        private readonly IUsuarioRepository _usuarioRepositorio;
 
-        public UsuarioController(IUsuarioRepositorio usuarioRepositorio)
+        public UsuarioController(IUsuarioRepository usuarioRepositorio)
         {
             _usuarioRepositorio = usuarioRepositorio;
         }
