@@ -3,9 +3,7 @@ using System.Runtime.CompilerServices;
 
 namespace ProjetoCriarConta.Interface
 {
-    public class IUsuarioRepository
-    {
-        public interface IUsuarioRepositorio
+        public interface IUsuarioRepository
         {
             //A INTERFACE NÃO CONTÉM CONTEM CÓDIGO APENAS A PROMESSA DO QUE DEVE
             // SER FEITO ( COMO UM CONTRATO)
@@ -14,5 +12,4 @@ namespace ProjetoCriarConta.Interface
             //Contrato para salvar um novo usuario no banco
             void CriarConta(LoginViewModel usuario);
         }
-    }
 }
